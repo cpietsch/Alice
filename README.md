@@ -2,6 +2,8 @@
 
 **The mobile partner for IBM Bob. Keep building from anywhere.**
 
+Live: https://warmup-assembly.vercel.app/
+
 Bob works in your IDE or terminal. When Bob needs you, Alice brings the decision to your
 phone: tap a next step, approve or reject a command, or speak a follow-up. Bob continues
 in the same session while you're away from your desk.
